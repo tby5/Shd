@@ -3,478 +3,678 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Saul's Gourmet Catering | Bay Area Event Catering</title>
-    <meta name="description" content="Gourmet hot dog and street food catering for Bay Area weddings, corporate events and private parties. Based in San José.">
-    <meta name="theme-color" content="#111827">
+    <title>Saul’s Hot Dogs &amp; Catering | Hot Dog Catering in San José and the Bay Area</title>
+    <meta name="description" content="Classic hot dogs, grilled fresh at your event. Saul’s caters offices, weddings, birthdays and parties across the Bay Area, with custom orders welcome. Based in San José.">
+    <meta name="theme-color" content="#24150F">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Saul’s Hot Dogs &amp; Catering">
+    <meta property="og:description" content="Classic hot dogs, grilled fresh at your event. Custom orders welcome. Serving San José and the whole Bay Area.">
+    <!-- To get a photo in link previews, add: <meta property="og:image" content="https://YOUR-SITE-URL/images/hero.jpg"> -->
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌭%3C/text%3E%3C/svg%3E">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
 
-    <script>document.documentElement.classList.add('js');</script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Saul's Hot Dogs & Catering",
+      "description": "Hot dog catering for offices, weddings, birthdays and parties across the San Francisco Bay Area. Custom orders welcome.",
+      "telephone": "+1-925-984-7186",
+      "email": "saulshotdogs@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "96 South First Street",
+        "addressLocality": "San José",
+        "addressRegion": "CA",
+        "postalCode": "95113",
+        "addressCountry": "US"
+      },
+      "areaServed": "San Francisco Bay Area",
+      "sameAs": ["https://www.instagram.com/SaulsCartsandCatering/"]
+    }
+    </script>
 
     <style>
         :root {
-            --dark: #111827;
-            --cream: #FAFAF8;
-            --amber: #D97706;
-            --amber-dark: #B45309;
-            --crimson: #991B1B;
-            --gray: #4B5563;
-            --line: #E5E7EB;
-            --radius: 16px;
-            --ease: cubic-bezier(.22, .8, .26, 1);
+            --mustard: #F7B500;
+            --mustard-deep: #DE9F00;
+            --ketchup: #D12A1F;
+            --ketchup-deep: #A81D14;
+            --char: #24150F;
+            --relish: #2E6B2E;
+            --soft: #5B4A40;
+            --line: #D9CCBF;
+            --on-char: #EADFD2;
+            --display: "Bowlby One", "Arial Black", Impact, sans-serif;
+            --body: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
         }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        html { scroll-behavior: smooth; scroll-padding-top: 72px; -webkit-text-size-adjust: 100%; }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; scroll-padding-top: calc(72px + env(safe-area-inset-top)); -webkit-text-size-adjust: 100%; }
         body {
-            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-            background: var(--cream);
-            color: var(--dark);
+            font-family: var(--body);
+            font-size: 17px;
             line-height: 1.6;
-            padding-bottom: calc(72px + env(safe-area-inset-bottom));
+            color: var(--char);
+            background: #fff;
+            padding-bottom: calc(76px + env(safe-area-inset-bottom));
             overflow-x: hidden;
         }
-        img { max-width: 100%; display: block; }
-        a { color: inherit; text-decoration: none; }
-        h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; line-height: 1.2; }
+        img, svg { max-width: 100%; display: block; }
+        a { color: inherit; }
+        ul, ol { list-style: none; }
+        h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.08; text-wrap: balance; }
+        h2 { font-size: clamp(1.9rem, 6.4vw, 3rem); }
+        h3 { font-size: 1.2rem; line-height: 1.2; }
+        p { text-wrap: pretty; }
 
-        .wrap { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-        section { padding: 56px 0; }
-        .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--amber); }
-        .section-title { font-size: 28px; margin: 8px 0 12px; }
-        .section-intro { color: var(--gray); max-width: 560px; }
+        :focus-visible { outline: 3px solid var(--ketchup); outline-offset: 3px; }
+        .on-dark :focus-visible, .topbar :focus-visible, .action-bar :focus-visible { outline-color: var(--mustard); }
+        .on-red :focus-visible { outline-color: #fff; }
 
-        .ig-icon { width: 20px; height: 20px; flex: 0 0 auto; }
+        .skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: #fff; color: var(--char); padding: 10px 16px; border-radius: 8px; font-weight: 700; }
+        .skip:focus { top: calc(12px + env(safe-area-inset-top)); }
 
-        /* Scroll progress bar */
-        .progress {
-            position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 60;
-            background: linear-gradient(90deg, var(--amber), #FBBF24);
-            transform-origin: 0 50%; transform: scaleX(0);
-            will-change: transform;
-        }
+        .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+        .section { padding: 64px 0; }
+        .section-intro { margin-top: 14px; max-width: 540px; color: var(--soft); font-size: 1.06rem; }
+        .on-dark { background: var(--char); color: #fff; --edge: var(--mustard); }
+        .on-dark .section-intro { color: var(--on-char); }
+        .on-red { background: var(--ketchup); color: #fff; }
+        .on-red .section-intro { color: #fff; }
+        .on-mustard { background: var(--mustard); }
+        .on-mustard .section-intro { color: var(--char); }
 
-        /* Buttons */
+        /* Buttons: flat colour, hard edge, press-down on tap */
         .btn {
             display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-            min-height: 52px; padding: 0 26px; border-radius: 12px;
-            font-weight: 700; font-size: 16px; border: 2px solid transparent;
-            cursor: pointer; transition: background .2s, color .2s, transform .15s, box-shadow .2s;
+            min-height: 54px; padding: 0 26px;
+            font: 800 1rem/1 var(--body);
+            text-decoration: none; text-align: center; cursor: pointer;
+            border: 3px solid var(--edge, var(--char)); border-radius: 12px;
+            box-shadow: 0 5px 0 var(--edge, var(--char));
+            transition: transform .12s, box-shadow .12s, background .15s;
         }
-        .btn:active { transform: scale(.98); }
-        .btn-primary { background: var(--amber); color: #fff; }
-        .btn-primary:hover { background: var(--amber-dark); box-shadow: 0 8px 24px rgba(217,119,6,.35); transform: translateY(-2px); }
-        .btn-ghost { background: rgba(255,255,255,.12); color: #fff; border-color: rgba(255,255,255,.55); }
-        .btn-ghost:hover { background: rgba(255,255,255,.25); }
-        .btn-dark { background: var(--dark); color: #fff; }
-        .btn-dark:hover { background: var(--amber-dark); }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 7px 0 var(--edge, var(--char)); }
+        .btn:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--edge, var(--char)); }
+        .btn-red { background: var(--ketchup); color: #fff; }
+        .btn-red:hover { background: var(--ketchup-deep); }
+        .btn-white { background: #fff; color: var(--char); }
+        .btn-mustard { background: var(--mustard); color: var(--char); }
         .btn-block { width: 100%; }
 
         /* Top bar */
         .topbar {
-            position: fixed; top: 0; left: 0; right: 0; z-index: 50;
-            background: rgba(17,24,39,.55);
-            -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+            position: sticky; top: 0; z-index: 50;
+            background: var(--char); color: #fff;
             padding-top: env(safe-area-inset-top);
-            transition: background .3s, box-shadow .3s;
         }
-        .topbar.scrolled { background: rgba(17,24,39,.95); box-shadow: 0 4px 24px rgba(0,0,0,.25); }
-        .topbar .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-        .logo { font-family: "Playfair Display", Georgia, serif; font-weight: 700; font-size: 22px; color: #fff; letter-spacing: .02em; }
-        .logo span { color: var(--amber); }
+        .topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 62px; }
+        .logo { font-family: var(--display); font-size: 1.7rem; color: var(--mustard); text-decoration: none; line-height: 1; }
+        .logo small { display: none; font: 700 .82rem/1 var(--body); color: #fff; margin-left: 10px; }
+        .nav { display: none; gap: 26px; }
+        .nav a { font-weight: 700; font-size: .98rem; text-decoration: none; padding: 6px 0; border-bottom: 3px solid transparent; }
+        .nav a:hover { border-bottom-color: var(--mustard); }
         .topbar-call {
             display: inline-flex; align-items: center; gap: 8px;
-            background: var(--amber); color: #fff; font-weight: 700; font-size: 14px;
-            padding: 9px 16px; border-radius: 999px; transition: transform .15s, background .2s;
+            background: var(--mustard); color: var(--char);
+            font-weight: 800; font-size: .95rem; text-decoration: none;
+            padding: 10px 18px; border-radius: 999px;
+            transition: background .15s;
         }
-        .topbar-call:hover { background: var(--amber-dark); transform: translateY(-1px); }
+        .topbar-call:hover { background: #fff; }
+        .topbar-call svg { width: 16px; height: 16px; }
+        .topbar-call .num { display: none; }
 
         /* Hero */
-        .hero {
-            position: relative; min-height: 100svh; color: #fff;
-            display: flex; align-items: flex-end; padding: 0; overflow: hidden;
+        .hero { background: var(--mustard); position: relative; }
+        .awning {
+            height: 44px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='44' viewBox='0 0 64 44'%3E%3Cpath d='M0 0h32v28a16 16 0 0 1-32 0z' fill='%23D12A1F'/%3E%3Cpath d='M32 0h32v28a16 16 0 0 1-32 0z' fill='%23FFFFFF'/%3E%3C/svg%3E") repeat-x top left / 64px 44px;
         }
-        .hero img {
-            position: absolute; left: 0; top: -10%; width: 100%; height: 120%;
-            object-fit: cover; object-position: 35% center;
-            will-change: transform;
-        }
-        .hero::after {
-            content: ""; position: absolute; inset: 0;
-            background: linear-gradient(180deg, rgba(17,24,39,.45) 0%, rgba(17,24,39,.35) 35%, rgba(17,24,39,.92) 100%);
-        }
-        .hero-content { position: relative; z-index: 2; padding: 120px 0 40px; will-change: transform, opacity; }
-        .hero h1 { font-size: 38px; margin: 12px 0 14px; }
-        .hero h1 em { color: #FBBF24; font-style: normal; }
-        .hero p { font-size: 17px; color: #E5E7EB; max-width: 520px; }
-        .hero-actions { display: flex; flex-direction: column; gap: 12px; margin-top: 26px; }
-        .scroll-cue {
-            position: absolute; z-index: 2; left: 50%; bottom: 18px; transform: translateX(-50%);
-            width: 26px; height: 42px; border: 2px solid rgba(255,255,255,.6); border-radius: 14px;
-            display: none;
-        }
-        .scroll-cue::after {
-            content: ""; position: absolute; left: 50%; top: 8px; width: 4px; height: 8px; margin-left: -2px;
-            background: #fff; border-radius: 2px; animation: cue 1.8s ease-in-out infinite;
-        }
-        @keyframes cue { 0% { opacity: 0; transform: translateY(0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(14px); } }
+        .hero-grid { display: grid; gap: 28px; padding-top: 36px; padding-bottom: 56px; align-items: center; }
+        .hero h1 { font-size: clamp(2.5rem, 11vw, 4.4rem); line-height: 1.02; letter-spacing: -.01em; }
+        .lede { margin-top: 20px; font-size: 1.15rem; max-width: 520px; }
+        .hero-actions { display: flex; flex-direction: column; gap: 14px; margin-top: 28px; }
+        .checks { margin-top: 28px; display: grid; gap: 10px; font-weight: 600; font-size: .98rem; }
+        .checks li { display: flex; gap: 10px; align-items: flex-start; }
+        .checks svg { flex: 0 0 22px; width: 22px; height: 22px; margin-top: 2px; }
+        .hero-art { max-width: 560px; width: 100%; margin: 0 auto; }
+        .dog { width: 100%; height: auto; overflow: visible; }
+        .dog .mustard { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 1.5s .5s cubic-bezier(.5, 0, .2, 1) backwards; }
+        @keyframes draw { from { stroke-dashoffset: 1; } }
 
-        /* Hero intro (plays on load) */
-        .js .hero-in { opacity: 0; transform: translateY(24px); animation: heroIn .9s var(--ease) forwards; animation-delay: calc(var(--i, 0) * 140ms + 150ms); }
-        @keyframes heroIn { to { opacity: 1; transform: none; } }
+        /* Ribbon */
+        .ribbon { background: var(--char); color: var(--mustard); overflow: hidden; padding: 16px 0; border-top: 4px solid var(--char); }
+        .ribbon-track { display: flex; width: max-content; animation: slide 45s linear infinite; }
+        .ribbon-group { display: flex; flex: 0 0 auto; }
+        .ribbon span { font-family: var(--display); font-size: 1.25rem; white-space: nowrap; display: flex; align-items: center; }
+        .ribbon span::after { content: ""; width: 26px; height: 10px; margin: 0 28px; border-radius: 5px; background: var(--ketchup); }
+        @keyframes slide { to { transform: translateX(-50%); } }
 
-        /* Scroll reveal */
-        .js [data-reveal] {
-            opacity: 0; transform: translateY(32px);
-            transition: opacity .8s var(--ease), transform .8s var(--ease);
-            transition-delay: var(--d, 0ms);
-        }
-        .js [data-reveal="left"] { transform: translateX(-36px); }
-        .js [data-reveal="right"] { transform: translateX(36px); }
-        .js [data-reveal="zoom"] { transform: scale(.94); }
-        .js [data-reveal].is-in { opacity: 1; transform: none; }
+        /* Menu */
+        .menu-grid { display: grid; gap: 40px; }
+        .menu-list { margin-top: 26px; }
+        .menu-list li { padding: 16px 0; border-bottom: 2px dashed var(--line); }
+        .menu-list li:first-child { border-top: 2px dashed var(--line); }
+        .menu-list h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+        .menu-list p { margin-top: 4px; color: var(--soft); font-size: 1rem; }
+        .tag { font: 800 .78rem/1 var(--body); padding: 6px 10px; border-radius: 999px; background: var(--mustard); color: var(--char); }
+        .tag.veg { background: var(--relish); color: #fff; }
+        .menu-note { margin-top: 20px; font-weight: 600; }
+        .photo { border: 3px solid var(--char); box-shadow: 8px 8px 0 var(--mustard); background: var(--char); }
+        .photo img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 1 / 1; }
+        .photo figcaption { background: var(--char); color: var(--on-char); font-size: .92rem; padding: 10px 14px; }
 
-        /* Event types */
-        .cards { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 28px; }
-        .card {
-            background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px;
-            position: relative; overflow: hidden;
+        /* Custom orders */
+        .custom-grid { display: grid; gap: 40px; align-items: center; }
+        .custom h2 { max-width: 520px; }
+        .custom .section-intro { max-width: 520px; }
+        .ideas { margin-top: 22px; display: grid; gap: 10px; font-weight: 600; }
+        .ideas li { display: flex; gap: 12px; align-items: flex-start; }
+        .ideas li::before { content: ""; flex: 0 0 22px; height: 10px; margin-top: 10px; border-radius: 5px; background: var(--mustard); }
+        .custom .btn { margin-top: 30px; }
+        .slip {
+            background: #fff; color: var(--char); padding: 24px;
+            border: 3px dashed var(--char); box-shadow: 8px 8px 0 var(--char);
+            transform: rotate(1.6deg); max-width: 420px; width: calc(100% - 10px);
         }
-        .card::before {
-            content: ""; position: absolute; left: 0; top: 0; height: 4px; width: 100%;
-            background: linear-gradient(90deg, var(--amber), #FBBF24);
-            transform: scaleX(0); transform-origin: 0 50%; transition: transform .5s var(--ease);
-        }
-        .card:hover { box-shadow: 0 14px 32px rgba(17,24,39,.1); transform: translateY(-4px); }
-        .card:hover::before { transform: scaleX(1); }
-        .js .card[data-reveal].is-in { transition: opacity .8s var(--ease), transform .35s var(--ease), box-shadow .35s; transition-delay: var(--d, 0ms), 0ms, 0ms; }
-        .card h3 { font-size: 20px; margin-bottom: 6px; }
-        .card p { color: var(--gray); font-size: 15px; }
-        .tag { display: inline-block; font-size: 12px; font-weight: 700; color: var(--amber-dark); background: #FEF3C7; padding: 3px 10px; border-radius: 999px; margin-bottom: 12px; }
+        .slip h3 { font-size: 1.3rem; padding-bottom: 12px; border-bottom: 3px solid var(--char); }
+        .slip li { display: flex; gap: 14px; align-items: baseline; padding: 11px 0; border-bottom: 2px dashed var(--line); font-weight: 600; }
+        .slip .qty { font-family: var(--display); font-size: 1.15rem; min-width: 44px; }
+        .slip p { margin-top: 14px; font-size: .95rem; color: var(--soft); }
+
+        /* Events */
+        .events { display: grid; gap: 28px; margin-top: 36px; }
+        .event { border-top: 5px solid var(--char); padding-top: 16px; }
+        .event .label { font-weight: 800; font-size: .92rem; color: var(--ketchup); }
+        .event h3 { margin: 4px 0 8px; font-size: 1.4rem; }
+        .event p { color: var(--soft); }
 
         /* Steps */
-        .steps-bg { background: var(--dark); color: #fff; }
-        .steps-bg .section-intro { color: #9CA3AF; }
-        .steps { list-style: none; margin-top: 28px; display: grid; gap: 22px; }
-        .steps li { display: flex; gap: 16px; align-items: flex-start; }
+        .steps-grid { display: grid; gap: 40px; align-items: center; }
+        .steps { margin-top: 30px; display: grid; gap: 26px; }
+        .steps li { display: flex; gap: 18px; align-items: flex-start; }
         .step-num {
-            flex: 0 0 40px; height: 40px; border-radius: 50%;
-            background: var(--amber); color: #fff; font-weight: 700;
+            flex: 0 0 46px; height: 46px; border-radius: 50%;
+            background: var(--mustard); color: var(--char);
+            font-family: var(--display); font-size: 1.25rem;
             display: flex; align-items: center; justify-content: center;
         }
-        .js .step-num { transform: scale(.4); transition: transform .6s cubic-bezier(.34, 1.56, .64, 1); transition-delay: calc(var(--d, 0ms) + 150ms); }
-        .js .is-in .step-num, .js .step-num.is-in { transform: scale(1); }
-        .steps h3 { font-size: 18px; margin-bottom: 2px; }
-        .steps p { color: #9CA3AF; font-size: 15px; }
+        .steps h3 { margin-bottom: 4px; }
+        .steps p { color: var(--on-char); }
+        .on-dark .photo { border-color: var(--mustard); box-shadow: 8px 8px 0 var(--ketchup); }
 
         /* Packages */
-        .packages { display: grid; gap: 14px; margin-top: 28px; }
-        .pkg { background: #fff; border: 2px solid var(--line); border-radius: var(--radius); padding: 22px; }
-        .pkg.featured { border-color: var(--amber); box-shadow: 0 10px 30px rgba(217,119,6,.15); }
-        .pkg:hover { border-color: var(--amber); }
-        .pkg-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
-        .pkg h3 { font-size: 20px; }
-        .price { font-weight: 700; color: var(--amber-dark); white-space: nowrap; }
-        .pkg p { color: var(--gray); font-size: 15px; margin-top: 6px; }
-        .fineprint { font-size: 13px; color: var(--gray); margin-top: 16px; }
+        .packages { display: grid; gap: 32px; margin-top: 40px; }
+        .pkg { background: #fff; border: 3px solid var(--char); box-shadow: 7px 7px 0 var(--char); padding: 26px 24px; display: flex; flex-direction: column; }
+        .pkg.featured { background: var(--mustard); }
+        .pkg .note { font-weight: 800; font-size: .88rem; margin-bottom: 8px; color: var(--ketchup-deep); }
+        .pkg.featured .note { color: var(--char); }
+        .price { font-family: var(--display); font-size: 2.2rem; line-height: 1; margin: 12px 0 14px; }
+        .price small { font: 700 .95rem var(--body); }
+        .pkg p { flex: 1; }
+        .pkg a { margin-top: 20px; font-weight: 800; text-decoration-thickness: 3px; text-underline-offset: 5px; }
+        .fineprint { margin-top: 30px; font-size: .92rem; color: var(--soft); max-width: 720px; }
 
         /* Reviews */
-        .reviews-bg { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-        .reviews { display: grid; gap: 14px; margin-top: 28px; }
-        .review { background: var(--cream); border-radius: var(--radius); padding: 22px; border: 1px solid var(--line); }
-        .stars { color: #F59E0B; letter-spacing: 2px; font-size: 14px; }
-        .review p { margin: 8px 0 10px; font-style: italic; }
-        .review small { color: var(--gray); font-weight: 600; }
+        .reviews { display: grid; gap: 28px; margin-top: 36px; }
+        .review { border-top: 5px solid var(--char); padding-top: 18px; }
+        .stars { letter-spacing: 3px; font-size: 1.05rem; }
+        .review blockquote { margin: 8px 0 12px; font-weight: 700; font-size: 1.2rem; line-height: 1.4; }
+        .review.big blockquote { font-size: 1.55rem; font-weight: 800; line-height: 1.28; }
+        .review cite { font-style: normal; font-weight: 600; font-size: .95rem; }
 
-        /* Instagram band */
-        .ig-band {
-            position: relative; overflow: hidden; color: #fff; text-align: center;
-            background: linear-gradient(135deg, #833AB4 0%, #C13584 35%, #E1306C 60%, #F77737 100%);
-            background-size: 200% 200%; animation: igShift 12s ease-in-out infinite;
-        }
-        @keyframes igShift { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
-        .ig-band::before, .ig-band::after {
-            content: ""; position: absolute; border-radius: 50%; background: rgba(255,255,255,.1);
-            animation: floaty 7s ease-in-out infinite;
-        }
-        .ig-band::before { width: 220px; height: 220px; left: -70px; top: -60px; }
-        .ig-band::after { width: 160px; height: 160px; right: -40px; bottom: -50px; animation-delay: -3s; }
-        @keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-16px); } }
-        .ig-band .wrap { position: relative; z-index: 1; max-width: 720px; }
-        .ig-badge {
-            width: 68px; height: 68px; border-radius: 20px; margin: 0 auto 16px;
-            background: #fff; color: #C13584; display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 10px 30px rgba(0,0,0,.2); animation: bob 3.2s ease-in-out infinite;
-        }
-        .ig-badge svg { width: 36px; height: 36px; }
-        @keyframes bob { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-8px) rotate(4deg); } }
-        .ig-band .eyebrow { color: #FDE68A; }
-        .ig-band .section-title { margin-bottom: 10px; }
-        .ig-band p { color: rgba(255,255,255,.92); max-width: 520px; margin: 0 auto; }
-        .ig-handle { display: block; font-weight: 700; font-size: 20px; margin: 16px 0 20px; letter-spacing: .01em; }
-        .btn-white { background: #fff; color: #C13584; }
-        .btn-white:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(0,0,0,.25); }
+        /* Service area */
+        .area { position: relative; overflow: hidden; isolation: isolate; }
+        .area-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+        .area::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(36,21,15,.94) 0%, rgba(36,21,15,.8) 60%, rgba(36,21,15,.62) 100%); }
+        .regions { margin-top: 26px; display: grid; gap: 10px 24px; grid-template-columns: 1fr; font-weight: 700; }
+        .regions li { display: flex; align-items: center; gap: 12px; }
+        .regions li::before { content: ""; flex: 0 0 20px; height: 8px; border-radius: 4px; background: var(--mustard); }
+        .follow { margin-top: 36px; padding-top: 26px; border-top: 2px solid rgba(255,255,255,.25); max-width: 520px; }
+        .follow p { color: var(--on-char); margin-bottom: 18px; }
+        .follow .btn svg { width: 20px; height: 20px; }
 
-        /* Area */
-        .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
-        .pill { background: #fff; border: 1px solid var(--line); padding: 8px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; transition: background .2s, color .2s, border-color .2s; }
-        .pill:hover { background: var(--amber); color: #fff; border-color: var(--amber); }
+        /* FAQ */
+        .faq-list { margin-top: 32px; max-width: 760px; border-top: 3px solid var(--char); }
+        .faq-list details { border-bottom: 3px solid var(--char); }
+        .faq-list summary {
+            cursor: pointer; list-style: none; padding: 20px 44px 20px 0; position: relative;
+            font-weight: 800; font-size: 1.1rem; line-height: 1.35;
+        }
+        .faq-list summary::-webkit-details-marker { display: none; }
+        .faq-list summary::after {
+            content: ""; position: absolute; right: 4px; top: 50%; width: 14px; height: 14px; margin-top: -9px;
+            border-right: 4px solid var(--ketchup); border-bottom: 4px solid var(--ketchup);
+            transform: rotate(45deg); transition: transform .2s;
+        }
+        .faq-list details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
+        .faq-list details p { padding: 0 0 22px; color: var(--soft); max-width: 640px; }
 
-        /* Form */
-        .form-card { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 22px; margin-top: 24px; }
+        /* Quote form */
+        .quote-grid { display: grid; gap: 40px; align-items: start; }
+        .quote-side .phone-line { margin-top: 22px; font-weight: 700; font-size: 1.1rem; }
+        .quote-side .phone-line a { font-family: var(--display); font-size: 1.5rem; text-decoration: none; display: inline-block; margin-top: 4px; }
+        .form-card { background: #fff; border: 3px solid var(--char); box-shadow: 8px 8px 0 var(--char); padding: 24px 22px 28px; }
         .field { margin-bottom: 16px; }
-        label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 6px; }
+        label { display: block; font-weight: 800; font-size: .92rem; margin-bottom: 6px; }
+        label .opt { font-weight: 600; color: var(--soft); }
         input, select, textarea {
-            width: 100%; min-height: 52px; padding: 12px 14px;
-            font: inherit; font-size: 16px; /* 16px stops iOS zoom on focus */
-            border: 1px solid #D1D5DB; border-radius: 12px; background: #fff; color: var(--dark);
+            width: 100%; min-height: 54px; padding: 12px 14px;
+            font: 500 16px/1.3 var(--body); /* 16px stops iOS zoom on focus */
+            color: var(--char); background: #fff;
+            border: 2px solid var(--char); border-radius: 8px;
         }
-        textarea { min-height: 100px; resize: vertical; }
-        input:focus, select:focus, textarea:focus { outline: 3px solid rgba(217,119,6,.35); border-color: var(--amber); }
+        textarea { min-height: 110px; resize: vertical; }
+        input:focus, select:focus, textarea:focus { outline: 3px solid var(--ketchup); outline-offset: 1px; }
         .row { display: grid; gap: 0; }
-        .form-note { font-size: 13px; color: var(--gray); margin-top: 12px; text-align: center; }
+        .form-status { margin-top: 16px; font-size: .95rem; font-weight: 600; min-height: 1.4em; }
+        .form-note { margin-top: 6px; font-size: .9rem; color: var(--soft); }
 
         /* Footer */
-        footer { background: var(--dark); color: #9CA3AF; padding: 36px 0; font-size: 14px; }
-        footer .logo { display: block; margin-bottom: 10px; }
-        footer a { color: #E5E7EB; }
-        footer p { margin-top: 6px; }
-        .footer-ig {
-            display: inline-flex; align-items: center; gap: 8px; margin-top: 12px;
-            padding: 8px 14px; border-radius: 999px; font-weight: 700; color: #fff;
-            background: linear-gradient(135deg, #833AB4, #E1306C 60%, #F77737);
-            transition: transform .2s, box-shadow .2s;
-        }
-        .footer-ig:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(225,48,108,.4); }
-        .footer-ig .ig-icon { width: 18px; height: 18px; }
+        footer { background: var(--char); color: var(--on-char); padding: 48px 0 40px; font-size: .98rem; }
+        .footer-grid { display: grid; gap: 28px; }
+        footer .logo { font-size: 2rem; display: inline-block; margin-bottom: 8px; }
+        footer a { text-decoration-thickness: 2px; text-underline-offset: 4px; }
+        footer p + p { margin-top: 6px; }
+        footer .legal { margin-top: 36px; padding-top: 20px; border-top: 2px solid rgba(255,255,255,.18); font-size: .88rem; }
 
-        /* Sticky bottom action bar (mobile) */
+        /* Sticky mobile bar */
         .action-bar {
-            position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+            position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
             display: flex; gap: 10px;
             padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
-            background: rgba(255,255,255,.96);
-            -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
-            border-top: 1px solid var(--line);
+            background: var(--char); border-top: 3px solid var(--mustard);
         }
-        .action-bar .btn { flex: 1; min-height: 48px; padding: 0 12px; font-size: 15px; }
+        .action-bar a {
+            flex: 1; min-height: 50px; border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 800; text-decoration: none;
+        }
+        .action-bar .call { background: #fff; color: var(--char); }
+        .action-bar .quote { background: var(--mustard); color: var(--char); }
 
-        /* Larger screens */
+        /* Tablet and up */
         @media (min-width: 720px) {
-            body { padding-bottom: 0; }
-            .action-bar { display: none; }
-            section { padding: 84px 0; }
-            .section-title { font-size: 36px; }
-            .hero h1 { font-size: 58px; }
-            .hero p { font-size: 19px; }
+            .section { padding: 96px 0; }
+            .wrap { padding: 0 32px; }
             .hero-actions { flex-direction: row; }
-            .hero-content { padding-bottom: 80px; }
-            .scroll-cue { display: block; }
-            .cards { grid-template-columns: repeat(2, 1fr); }
-            .packages, .reviews { grid-template-columns: repeat(3, 1fr); }
-            .steps { grid-template-columns: repeat(3, 1fr); }
+            .events { grid-template-columns: 1fr 1fr; gap: 40px 48px; }
+            .packages { grid-template-columns: repeat(3, 1fr); gap: 30px; }
+            .reviews { grid-template-columns: 1fr 1fr; gap: 36px 48px; }
+            .review.big { grid-column: 1 / -1; }
+            .review.big blockquote { font-size: 2rem; max-width: 820px; }
+            .regions { grid-template-columns: 1fr 1fr; max-width: 660px; }
             .row { grid-template-columns: 1fr 1fr; gap: 16px; }
-            .form-card { padding: 36px; }
+            .form-card { padding: 34px 34px 38px; }
+            .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; }
+        }
+
+        /* Desktop */
+        @media (min-width: 900px) {
+            body { padding-bottom: 0; font-size: 18px; }
+            .action-bar { display: none; }
+            .logo small { display: inline; }
+            .nav { display: flex; }
+            .topbar-call .num { display: inline; }
+            .topbar-call .label { display: none; }
+            .hero-grid { grid-template-columns: 1.1fr .9fr; gap: 40px; padding-top: 56px; padding-bottom: 88px; }
+            .menu-grid { grid-template-columns: 1.15fr .85fr; gap: 72px; align-items: start; }
+            .menu-grid .photo { position: sticky; top: 100px; }
+            .custom-grid { grid-template-columns: 1.1fr .9fr; gap: 72px; }
+            .slip { justify-self: center; }
+            .steps-grid { grid-template-columns: 1.05fr .95fr; gap: 72px; }
+            .quote-grid { grid-template-columns: .8fr 1.2fr; gap: 72px; }
         }
 
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
-            .btn, .card, .card::before, .topbar { transition: none; }
-            .js .hero-in { animation: none; opacity: 1; transform: none; }
-            .js [data-reveal] { opacity: 1; transform: none; transition: none; }
-            .js .step-num { transform: none; transition: none; }
-            .scroll-cue::after, .ig-band, .ig-band::before, .ig-band::after, .ig-badge { animation: none; }
-            .progress { display: none; }
+            .ribbon-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; }
+            .ribbon-group + .ribbon-group { display: none; }
+            .ribbon-group { flex-wrap: wrap; justify-content: center; row-gap: 8px; }
+            .dog .mustard { animation: none; }
+            .btn, .faq-list summary::after { transition: none; }
         }
     </style>
 </head>
 <body>
 
-    <div class="progress" id="progress" aria-hidden="true"></div>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Top bar: logo and one tap-to-call button, no menu -->
-    <header class="topbar" id="topbar">
+    <header class="topbar">
         <div class="wrap">
-            <a href="#top" class="logo">SAUL<span>'S</span></a>
-            <a href="tel:+19259847186" class="topbar-call" aria-label="Call Saul's Catering">Call Us</a>
+            <a href="#top" class="logo" aria-label="Saul’s Hot Dogs and Catering, back to top">Saul’s<small>Hot Dogs &amp; Catering</small></a>
+            <nav class="nav" aria-label="Main">
+                <a href="#menu">Menu</a>
+                <a href="#custom">Custom orders</a>
+                <a href="#packages">Pricing</a>
+                <a href="#faq">Questions</a>
+                <a href="#quote">Get a quote</a>
+            </nav>
+            <a href="tel:+19259847186" class="topbar-call" aria-label="Call Saul’s at (925) 984-7186">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+                <span class="label">Call</span><span class="num">(925) 984-7186</span>
+            </a>
         </div>
     </header>
 
-    <main id="top">
+    <main id="main">
 
         <!-- Hero -->
-        <section class="hero" id="hero">
-            <img id="hero-img" src="images/hero.jpg" alt="Aerial view of the Golden Gate Bridge with the San Francisco skyline and Bay Bridge behind it" fetchpriority="high">
-            <div class="wrap hero-content" id="hero-content">
-                <span class="eyebrow hero-in" style="color:#FBBF24;--i:0">Bay Area Event Catering</span>
-                <h1 class="hero-in" style="--i:1">Gourmet catering for <em>every Bay Area event.</em></h1>
-                <p class="hero-in" style="--i:2">Weddings, company events and private parties. We bring the grill, the staff and the setup so you can enjoy your guests.</p>
-                <div class="hero-actions hero-in" style="--i:3">
-                    <a href="#quote" class="btn btn-primary">Request a Quote</a>
-                    <a href="tel:+19259847186" class="btn btn-ghost">Call (925) 984-7186</a>
+        <section class="hero" id="top">
+            <div class="awning" aria-hidden="true"></div>
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <h1>Hot dogs, grilled fresh at your event.</h1>
+                    <p class="lede">Saul’s brings the grill, the toppings and the crew to offices, weddings and backyards across the Bay Area. Order the classics, or ask for something made just for your crowd.</p>
+                    <div class="hero-actions">
+                        <a href="#quote" class="btn btn-red">Get a quote</a>
+                        <a href="tel:+19259847186" class="btn btn-white">Call (925) 984-7186</a>
+                    </div>
+                    <ul class="checks">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>We reply to every request within 2 business hours</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Free delivery within 25 miles of downtown San José</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Vegetarian, vegan and gluten-free options available</li>
+                    </ul>
+                </div>
+                <div class="hero-art">
+                    <svg class="dog" viewBox="0 0 520 330" role="img" aria-label="Illustration of a hot dog in a bun with a squiggle of mustard">
+                        <ellipse cx="262" cy="300" rx="210" ry="14" fill="#24150F" opacity=".14"/>
+                        <g transform="rotate(-5 260 175)">
+                            <rect x="48" y="104" width="424" height="168" rx="72" fill="#C98324"/>
+                            <rect x="16" y="118" width="488" height="80" rx="40" fill="#A8301D"/>
+                            <rect x="48" y="126" width="424" height="11" rx="5.5" fill="#fff" opacity=".24"/>
+                            <g stroke="#6E1A0F" stroke-width="7" stroke-linecap="round" opacity=".5">
+                                <path d="M96 132l12 26M154 132l12 26M212 132l12 26M270 132l12 26M328 132l12 26M386 132l12 26M444 132l12 26"/>
+                            </g>
+                            <path class="mustard" pathLength="1" d="M78 142 q20 -24 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#F7B500" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M48 196 Q48 166 94 166 H426 Q472 166 472 196 V212 Q472 272 412 272 H108 Q48 272 48 212 Z" fill="#F4BC62"/>
+                            <path d="M82 236 Q82 252 110 252 H300" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".38"/>
+                        </g>
+                    </svg>
                 </div>
             </div>
-            <div class="scroll-cue" aria-hidden="true"></div>
         </section>
 
-        <!-- What we cater -->
-        <section id="events">
-            <div class="wrap">
-                <span class="eyebrow" data-reveal>What We Cater</span>
-                <h2 class="section-title" data-reveal style="--d:80ms">Events of every size</h2>
-                <p class="section-intro" data-reveal style="--d:160ms">From 20 guests in a backyard to 500+ at your business event, we handle the food and the service.</p>
+        <!-- Ribbon -->
+        <div class="ribbon" aria-hidden="true">
+            <div class="ribbon-track">
+                <div class="ribbon-group">
+                    <span>Classic dogs</span><span>Chili cheese</span><span>Chicago style</span><span>Elote Caliente</span><span>Veggie dogs</span><span>Custom orders</span><span>Weddings</span><span>Offices</span><span>Backyards</span><span>Food truck</span>
+                </div>
+                <div class="ribbon-group">
+                    <span>Classic dogs</span><span>Chili cheese</span><span>Chicago style</span><span>Elote Caliente</span><span>Veggie dogs</span><span>Custom orders</span><span>Weddings</span><span>Offices</span><span>Backyards</span><span>Food truck</span>
+                </div>
+            </div>
+        </div>
 
-                <div class="cards" data-stagger>
-                    <div class="card" data-reveal>
-                        <span class="tag">50 to 500+ guests</span>
-                        <h3>Corporate Events</h3>
+        <!-- Menu -->
+        <section class="section menu" id="menu">
+            <div class="wrap menu-grid">
+                <div>
+                    <h2>The classics, done right</h2>
+                    <p class="section-intro">Simple, familiar and always a crowd-pleaser. Every dog is grilled on site and served hot, with toppings your guests can pile on.</p>
+
+                    <ul class="menu-list">
+                        <li>
+                            <h3>The Classic</h3>
+                            <p>A grilled dog in a toasted bun with ketchup, mustard, relish and onions.</p>
+                        </li>
+                        <li>
+                            <h3>Chili Cheese Dog</h3>
+                            <p>Warm chili and melted cheese over a grilled dog.</p>
+                        </li>
+                        <li>
+                            <h3>Chicago Style</h3>
+                            <p>Mustard, relish, onion, tomato, a pickle spear, sport peppers and celery salt.</p>
+                        </li>
+                        <li>
+                            <h3>Elote Caliente <span class="tag">Guest favorite</span></h3>
+                            <p>Street-corn flavor with a little heat. The dog our guests keep talking about.</p>
+                        </li>
+                        <li>
+                            <h3>Veggie Dog <span class="tag veg">Meatless</span></h3>
+                            <p>A meatless option for vegetarian and vegan guests, with all the same toppings.</p>
+                        </li>
+                        <li>
+                            <h3>Chips and lemonade</h3>
+                            <p>Kettle chips and house lemonade to go with every dog.</p>
+                        </li>
+                    </ul>
+                    <p class="menu-note">Vegetarian, vegan and gluten-free options come with every package. Just tell us what you need when you book.</p>
+                </div>
+                <figure class="photo">
+                    <img src="images/toppings.jpg" alt="Close-up of grilled onions and peppers" width="1000" height="1000" loading="lazy">
+                    <figcaption>Grilled onions and peppers, ready to pile on.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Custom orders -->
+        <section class="section custom on-red" id="custom">
+            <div class="wrap custom-grid">
+                <div>
+                    <h2>Don’t see your dog? We’ll build it.</h2>
+                    <p class="section-intro">We take custom orders. Tell us what your crowd loves and we will make a menu around it.</p>
+                    <ul class="ideas">
+                        <li>A late-night snack station for your wedding</li>
+                        <li>A mild-only menu for a kids’ birthday</li>
+                        <li>Your favorite toppings, just the way you like them</li>
+                        <li>Wrappers printed with your company logo or your names</li>
+                    </ul>
+                    <a href="#quote" class="btn btn-white" data-package="custom">Tell us your idea</a>
+                </div>
+                <aside class="slip" aria-label="Sample custom order">
+                    <h3>Sample order for 60 guests</h3>
+                    <ul>
+                        <li><span class="qty">40</span>The Classic</li>
+                        <li><span class="qty">15</span>Chili Cheese Dog</li>
+                        <li><span class="qty">5</span>Veggie Dog</li>
+                        <li><span class="qty">+</span>Extra grilled onions and peppers</li>
+                    </ul>
+                    <p>Your order can look like this, or nothing like it.</p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Events -->
+        <section class="section" id="events">
+            <div class="wrap">
+                <h2>Made for every kind of gathering</h2>
+                <p class="section-intro">From 20 guests in a backyard to 500 or more at a company event, we handle the food and the service.</p>
+
+                <div class="events">
+                    <div class="event">
+                        <span class="label">50 to 500+ guests</span>
+                        <h3>Company events</h3>
                         <p>Team lunches, launches and campus activations. Boxed meals or live stations, with direct invoicing available.</p>
                     </div>
-                    <div class="card" data-reveal>
-                        <span class="tag">Full service</span>
-                        <h3>Weddings &amp; Galas</h3>
-                        <p>Late-night snack stations, cocktail hours and rehearsal dinners with custom branded wrappers.</p>
+                    <div class="event">
+                        <span class="label">Full service</span>
+                        <h3>Weddings and galas</h3>
+                        <p>Late-night snack stations, cocktail hours and rehearsal dinners, with custom branded wrappers.</p>
                     </div>
-                    <div class="card" data-reveal>
-                        <span class="tag">20+ guests</span>
-                        <h3>Private Parties</h3>
-                        <p>Birthdays, graduations and block parties. Our compact setup fits backyards and patios with zero fuss cleanup.</p>
+                    <div class="event">
+                        <span class="label">20+ guests</span>
+                        <h3>Private parties</h3>
+                        <p>Birthdays, graduations and block parties. Our compact setup fits backyards and patios, and cleanup is on us.</p>
                     </div>
-                    <div class="card" data-reveal>
-                        <span class="tag">Live grill</span>
-                        <h3>Food Truck</h3>
-                        <p>Our truck pulls up to your venue and serves fast. Great for festivals, office parks and community events.</p>
+                    <div class="event">
+                        <span class="label">Live grill</span>
+                        <h3>Food truck service</h3>
+                        <p>Our truck pulls up to your venue and serves fast. A great fit for festivals, office parks and community events.</p>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- How it works -->
-        <section class="steps-bg">
-            <div class="wrap">
-                <span class="eyebrow" data-reveal>How It Works</span>
-                <h2 class="section-title" data-reveal style="--d:80ms">Booking is simple</h2>
-                <p class="section-intro" data-reveal style="--d:160ms">Three steps from first message to a fed crowd.</p>
-
-                <ol class="steps" data-stagger="180">
-                    <li data-reveal>
-                        <div class="step-num">1</div>
-                        <div>
-                            <h3>Tell us about your event</h3>
-                            <p>Date, guest count and location. It takes about a minute.</p>
-                        </div>
-                    </li>
-                    <li data-reveal>
-                        <div class="step-num">2</div>
-                        <div>
-                            <h3>Get a custom quote</h3>
-                            <p>Our event team replies within 2 business hours with options that fit your budget.</p>
-                        </div>
-                    </li>
-                    <li data-reveal>
-                        <div class="step-num">3</div>
-                        <div>
-                            <h3>We handle the rest</h3>
-                            <p>We arrive, set up, serve and clean up. You enjoy the party.</p>
-                        </div>
-                    </li>
-                </ol>
+        <section class="section on-dark" id="how">
+            <div class="wrap steps-grid">
+                <div>
+                    <h2>Booking takes about a minute</h2>
+                    <p class="section-intro">Three steps from your first message to a happy, well-fed crowd.</p>
+                    <ol class="steps">
+                        <li>
+                            <div class="step-num" aria-hidden="true">1</div>
+                            <div>
+                                <h3>Tell us about your event</h3>
+                                <p>Share your date, guest count and location. It takes about a minute.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="step-num" aria-hidden="true">2</div>
+                            <div>
+                                <h3>Get a custom quote</h3>
+                                <p>We reply within 2 business hours with options that fit your budget.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="step-num" aria-hidden="true">3</div>
+                            <div>
+                                <h3>We handle the rest</h3>
+                                <p>We arrive, set up, serve and clean up. You enjoy the party.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+                <figure class="photo">
+                    <img src="images/setup.jpg" alt="A serving table with stacked plates and two covered chafing dishes, ready for guests" width="1600" height="1036" loading="lazy" style="aspect-ratio: 4 / 3;">
+                    <figcaption>Setup, serving and cleanup are all handled for you.</figcaption>
+                </figure>
             </div>
         </section>
 
         <!-- Packages -->
-        <section id="packages">
+        <section class="section" id="packages">
             <div class="wrap">
-                <span class="eyebrow" data-reveal>Catering Packages</span>
-                <h2 class="section-title" data-reveal style="--d:80ms">Simple per-guest pricing</h2>
-                <p class="section-intro" data-reveal style="--d:160ms">Pick a starting point and we will tailor it to your event.</p>
+                <h2>Simple per-guest pricing</h2>
+                <p class="section-intro">Start with a package and we will adjust it to fit your event.</p>
 
-                <div class="packages" data-stagger="140">
-                    <div class="pkg" data-reveal="zoom">
-                        <div class="pkg-head"><h3>Classic Craft</h3><span class="price">$18 / guest</span></div>
-                        <p>Two signature dogs, kettle chips and house lemonade.</p>
+                <div class="packages">
+                    <div class="pkg">
+                        <h3>The Classic</h3>
+                        <div class="price">$18 <small>per guest</small></div>
+                        <p>Two classic dogs, kettle chips and house lemonade. Simple and satisfying.</p>
+                        <a href="#quote" data-package="classic">Ask about The Classic</a>
                     </div>
-                    <div class="pkg featured" data-reveal="zoom">
-                        <div class="pkg-head"><h3>Artisanal Gourmet</h3><span class="price">$26 / guest</span></div>
-                        <p>Full signature and wagyu selection, two gourmet sides and craft beverages.</p>
+                    <div class="pkg featured">
+                        <span class="note">Great for bigger crowds</span>
+                        <h3>The Works</h3>
+                        <div class="price">$26 <small>per guest</small></div>
+                        <p>Our full classic menu, a toppings bar, two sides and drinks for the table.</p>
+                        <a href="#quote" data-package="works">Ask about The Works</a>
                     </div>
-                    <div class="pkg" data-reveal="zoom">
-                        <div class="pkg-head"><h3>Executive Reserve</h3><span class="price">$38 / guest</span></div>
-                        <p>Live grill chef station, wagyu and vegan options, truffle sides and desserts.</p>
+                    <div class="pkg">
+                        <h3>Custom Order</h3>
+                        <div class="price">Your call</div>
+                        <p>Your menu, your toppings, your theme. Tell us what you have in mind and we will price it to fit.</p>
+                        <a href="#quote" data-package="custom">Plan a custom order</a>
                     </div>
                 </div>
-                <p class="fineprint" data-reveal>Starting prices. Service fee, tax and add-ons like staffing are quoted separately. Vegan, vegetarian and gluten-free options available on every package.</p>
+                <p class="fineprint">Prices are starting prices per guest. Service fee, tax and add-ons such as extra staffing are quoted separately. Vegetarian, vegan and gluten-free options are available with every package.</p>
             </div>
         </section>
 
         <!-- Reviews -->
-        <section class="reviews-bg">
+        <section class="section on-mustard" id="reviews">
             <div class="wrap">
-                <span class="eyebrow" data-reveal>Client Feedback</span>
-                <h2 class="section-title" data-reveal style="--d:80ms">Trusted around the Bay</h2>
-
-                <div class="reviews" data-stagger="140">
-                    <div class="review" data-reveal>
-                        <div class="stars">★★★★★</div>
-                        <p>"Saul's catered our event. Smooth logistics and effortless booking."</p>
-                        <small>Kenneth S., Client</small>
-                    </div>
-                    <div class="review" data-reveal>
-                        <div class="stars">★★★★★</div>
-                        <p>"We booked Saul's 2 months ago and my friends are still raving about the Elote Caliente dogs!"</p>
-                        <small>Elena &amp; Liam Vance, Event Hosts</small>
-                    </div>
-                    <div class="review" data-reveal>
-                        <div class="stars">★★★★★</div>
-                        <p>"The food was incredible."</p>
-                        <small>Devon Kroll, Birthday Host, San Francisco</small>
-                    </div>
+                <h2>What our guests say</h2>
+                <div class="reviews">
+                    <figure class="review big">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <blockquote>“We booked Saul’s two months ago and my friends are still raving about the Elote Caliente dogs!”</blockquote>
+                        <figcaption><cite>Elena and Liam Vance, event hosts</cite></figcaption>
+                    </figure>
+                    <figure class="review">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <blockquote>“Saul’s catered our event. Smooth logistics and effortless booking.”</blockquote>
+                        <figcaption><cite>Kenneth S., client</cite></figcaption>
+                    </figure>
+                    <figure class="review">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <blockquote>“The food was incredible.”</blockquote>
+                        <figcaption><cite>Devon Kroll, birthday host, San Francisco</cite></figcaption>
+                    </figure>
                 </div>
-            </div>
-        </section>
-
-        <!-- Instagram feature (location 1 of 2) -->
-        <section class="ig-band" id="instagram">
-            <div class="wrap">
-                <div class="ig-badge" data-reveal="zoom" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-                </div>
-                <span class="eyebrow" data-reveal style="--d:80ms">Follow the Cart</span>
-                <h2 class="section-title" data-reveal style="--d:140ms">See what we are grilling</h2>
-                <p data-reveal style="--d:200ms">Event recaps, new menu drops and where the cart is parked next. Follow along and tag us at your party.</p>
-                <span class="ig-handle" data-reveal style="--d:260ms">@SaulsCartsandCatering</span>
-                <a class="btn btn-white" data-reveal style="--d:320ms" href="https://www.instagram.com/SaulsCartsandCatering/" target="_blank" rel="noopener noreferrer">
-                    <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-                    Follow on Instagram
-                </a>
             </div>
         </section>
 
         <!-- Service area -->
-        <section id="area">
+        <section class="section area on-dark" id="area">
+            <img class="area-bg" src="images/hero.jpg" alt="" width="1800" height="1237" loading="lazy">
             <div class="wrap">
-                <span class="eyebrow" data-reveal>Service Area</span>
-                <h2 class="section-title" data-reveal style="--d:80ms">Based in San José, serving the whole Bay</h2>
-                <p class="section-intro" data-reveal style="--d:160ms">Free delivery within 25 miles of Downtown San José. Farther events are quoted with a small travel fee.</p>
-                <div class="pills" data-stagger="90">
-                    <span class="pill" data-reveal="zoom">San José &amp; South Bay</span>
-                    <span class="pill" data-reveal="zoom">San Francisco</span>
-                    <span class="pill" data-reveal="zoom">Peninsula &amp; Palo Alto</span>
-                    <span class="pill" data-reveal="zoom">East Bay &amp; Oakland</span>
-                    <span class="pill" data-reveal="zoom">Marin</span>
+                <h2>Based in San José. Serving the whole Bay Area.</h2>
+                <p class="section-intro">Delivery is free within 25 miles of downtown San José. Farther events get a small travel fee.</p>
+                <ul class="regions">
+                    <li>San José and the South Bay</li>
+                    <li>San Francisco</li>
+                    <li>The Peninsula and Palo Alto</li>
+                    <li>East Bay and Oakland</li>
+                    <li>Marin</li>
+                </ul>
+                <div class="follow">
+                    <p>Event recaps, new menu drops and where the cart is parked next. Follow along and tag us at your party.</p>
+                    <a class="btn btn-white" href="https://www.instagram.com/SaulsCartsandCatering/" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                        Follow @SaulsCartsandCatering
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" id="faq">
+            <div class="wrap">
+                <h2>Questions, answered</h2>
+                <div class="faq-list">
+                    <details>
+                        <summary>How far ahead should I book?</summary>
+                        <p>As early as you can, especially for weekends. Send us your date and we will let you know if we are free.</p>
+                    </details>
+                    <details>
+                        <summary>How many guests can you serve?</summary>
+                        <p>We cater events from about 20 guests to 500 or more.</p>
+                    </details>
+                    <details>
+                        <summary>Can I order something that is not on the menu?</summary>
+                        <p>Yes. Custom orders are welcome. Describe your idea in the quote form or give us a call, and we will make a plan together.</p>
+                    </details>
+                    <details>
+                        <summary>Do you have vegetarian, vegan or gluten-free options?</summary>
+                        <p>Yes, with every package. Mention any dietary needs in your request and we will build them into your menu.</p>
+                    </details>
+                    <details>
+                        <summary>What is included in the price?</summary>
+                        <p>Packages are priced per guest. Service fee, tax and add-ons such as extra staffing are quoted separately, so you will always see the full total before you book.</p>
+                    </details>
+                    <details>
+                        <summary>Is there a delivery fee?</summary>
+                        <p>Delivery is free within 25 miles of downtown San José. For events farther away, we add a small travel fee to your quote.</p>
+                    </details>
+                    <details>
+                        <summary>What do you take care of on the day?</summary>
+                        <p>Everything. We arrive, set up, serve and clean up, so you can enjoy the party.</p>
+                    </details>
                 </div>
             </div>
         </section>
 
         <!-- Quote form -->
-        <section id="quote" style="background:#fff;border-top:1px solid var(--line);">
-            <div class="wrap" style="max-width:720px;">
-                <span class="eyebrow" data-reveal>Request a Quote</span>
-                <h2 class="section-title" data-reveal style="--d:80ms">Let's plan your event</h2>
-                <p class="section-intro" data-reveal style="--d:160ms">Share a few details and we will check your date and send a custom quote.</p>
+        <section class="section on-mustard" id="quote">
+            <div class="wrap quote-grid">
+                <div class="quote-side">
+                    <h2>Let’s plan your event</h2>
+                    <p class="section-intro">Share a few details and we will check your date and send a custom quote. We reply within 2 business hours.</p>
+                    <p class="phone-line">Prefer to talk?<br><a href="tel:+19259847186">(925) 984-7186</a></p>
+                </div>
 
-                <form id="quote-form" class="form-card" data-reveal style="--d:200ms">
+                <form id="quote-form" class="form-card" novalidate>
                     <div class="row">
                         <div class="field">
                             <label for="name">Full name</label>
@@ -503,24 +703,34 @@
                         <div class="field">
                             <label for="type">Event type</label>
                             <select id="type" name="type">
-                                <option>Corporate Event</option>
-                                <option>Wedding or Gala</option>
-                                <option>Private Party</option>
-                                <option>Food Truck</option>
+                                <option>Company event</option>
+                                <option>Wedding or gala</option>
+                                <option>Private party</option>
+                                <option>Food truck</option>
                                 <option>Other</option>
                             </select>
                         </div>
                         <div class="field">
-                            <label for="location">Event city or zip</label>
-                            <input id="location" name="location" type="text" placeholder="Mountain View, 94043" required>
+                            <label for="package">Package</label>
+                            <select id="package" name="package">
+                                <option value="unsure">Not sure yet</option>
+                                <option value="classic">The Classic ($18 per guest)</option>
+                                <option value="works">The Works ($26 per guest)</option>
+                                <option value="custom">Custom order</option>
+                            </select>
                         </div>
                     </div>
                     <div class="field">
-                        <label for="notes">Notes (optional)</label>
-                        <textarea id="notes" name="notes" placeholder="Dietary needs, timeline, anything else we should know"></textarea>
+                        <label for="location">Event city or zip code</label>
+                        <input id="location" name="location" type="text" placeholder="Mountain View, 94043" required>
                     </div>
-                    <button type="submit" class="btn btn-dark btn-block">Send Request</button>
-                    <p class="form-note">Opens your email app with the details filled in. Prefer to talk? <a href="tel:+19259847186" style="color:var(--amber-dark);font-weight:700;">Call us</a>.</p>
+                    <div class="field">
+                        <label for="notes">Notes <span class="opt">(optional)</span></label>
+                        <textarea id="notes" name="notes" placeholder="Dietary needs, favorite toppings, timeline, anything else we should know"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-red btn-block">Send my request</button>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    <p class="form-note">This opens your email app with your details filled in. Just press send.</p>
                 </form>
             </div>
         </section>
@@ -528,104 +738,82 @@
 
     <footer>
         <div class="wrap">
-            <span class="logo">SAUL<span>'S</span></span>
-            <p>Gourmet Hot Dogs &amp; Catering</p>
-            <p>96 South First Street, San José, CA 95113</p>
-            <p><a href="tel:+19259847186">(925) 984-7186</a></p>
-            <p><a href="mailto:saulshotdogs@gmail.com"> saulshotdogs@gmail.com </a></p>
-            <!-- Instagram (location 2 of 2) -->
-            <a class="footer-ig" href="https://www.instagram.com/SaulsCartsandCatering/" target="_blank" rel="noopener noreferrer" aria-label="Saul's on Instagram, @SaulsCartsandCatering">
-                <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-                @SaulsCartsandCatering
-            </a>
-            <p style="margin-top:18px;">© 2026 Saul's Hot Dogs &amp; Gourmet Catering. All rights reserved.</p>
+            <div class="footer-grid">
+                <div>
+                    <a href="#top" class="logo">Saul’s</a>
+                    <p>Hot dogs and catering for the whole Bay Area.</p>
+                </div>
+                <div>
+                    <p>96 South First Street<br>San José, CA 95113</p>
+                    <p><a href="tel:+19259847186">(925) 984-7186</a></p>
+                    <p><a href="mailto:saulshotdogs@gmail.com">saulshotdogs@gmail.com</a></p>
+                </div>
+                <div>
+                    <p><a href="https://www.instagram.com/SaulsCartsandCatering/" target="_blank" rel="noopener noreferrer">Instagram: @SaulsCartsandCatering</a></p>
+                    <p><a href="#menu">Menu</a></p>
+                    <p><a href="#packages">Pricing</a></p>
+                    <p><a href="#quote">Get a quote</a></p>
+                </div>
+            </div>
+            <p class="legal">© <span id="year">2026</span> Saul’s Hot Dogs &amp; Catering. All rights reserved.</p>
         </div>
     </footer>
 
     <!-- Sticky mobile action bar -->
     <div class="action-bar">
-        <a href="tel:+19259847186" class="btn btn-dark">Call</a>
-        <a href="#quote" class="btn btn-primary">Get a Quote</a>
+        <a href="tel:+19259847186" class="call">Call</a>
+        <a href="#quote" class="quote">Get a quote</a>
     </div>
 
     <script>
-        // Block past dates in the date picker
-        var dateInput = document.getElementById('date');
-        if (dateInput) {
-            var d = new Date();
-            dateInput.min = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-        }
-
-        // Send the inquiry through the visitor's email app (no backend needed on GitHub Pages)
-        document.getElementById('quote-form').addEventListener('submit', function (e) {
-            e.preventDefault();
-            var f = e.target;
-            var lines = [
-                'Name: ' + f.name.value,
-                'Phone: ' + f.phone.value,
-                'Email: ' + f.email.value,
-                'Event type: ' + f.type.value,
-                'Date: ' + f.date.value,
-                'Guests: ' + f.guests.value,
-                'Location: ' + f.location.value,
-                'Notes: ' + (f.notes.value || 'None')
-            ];
-            var subject = 'Catering inquiry: ' + f.type.value + ' on ' + f.date.value;
-            window.location.href = 'mailto:catering@saulsgourmet.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
-        });
-
-        // ---- Scroll animations ----
         (function () {
-            var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            // Where quote requests are sent
+            var EMAIL = 'saulshotdogs@gmail.com';
 
-            // Stagger children inside any [data-stagger] container
-            document.querySelectorAll('[data-stagger]').forEach(function (group) {
-                var step = parseInt(group.getAttribute('data-stagger'), 10) || 110;
-                group.querySelectorAll(':scope > [data-reveal]').forEach(function (el, i) {
-                    el.style.setProperty('--d', (i * step) + 'ms');
+            var d = new Date();
+            var pad = function (n) { return String(n).padStart(2, '0'); };
+            var today = d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+
+            document.getElementById('year').textContent = d.getFullYear();
+
+            // Block past dates in the date picker
+            var dateInput = document.getElementById('date');
+            if (dateInput) { dateInput.min = today; }
+
+            // Package links pre-fill the form
+            var pkg = document.getElementById('package');
+            document.querySelectorAll('[data-package]').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    if (pkg) { pkg.value = link.getAttribute('data-package'); }
                 });
             });
 
-            // Reveal on enter
-            var targets = document.querySelectorAll('[data-reveal]');
-            if (reduce || !('IntersectionObserver' in window)) {
-                targets.forEach(function (el) { el.classList.add('is-in'); });
-            } else {
-                var io = new IntersectionObserver(function (entries) {
-                    entries.forEach(function (entry) {
-                        if (entry.isIntersecting) {
-                            entry.target.classList.add('is-in');
-                            io.unobserve(entry.target);
-                        }
-                    });
-                }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
-                targets.forEach(function (el) { io.observe(el); });
-            }
-
-            // Scroll-linked effects: progress bar, topbar, hero parallax
-            var bar = document.getElementById('progress');
-            var topbar = document.getElementById('topbar');
-            var heroImg = document.getElementById('hero-img');
-            var heroContent = document.getElementById('hero-content');
-            var ticking = false;
-
-            function update() {
-                var y = window.pageYOffset || document.documentElement.scrollTop;
-                var max = document.documentElement.scrollHeight - window.innerHeight;
-                bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0) + ')';
-                topbar.classList.toggle('scrolled', y > 40);
-
-                if (!reduce && y < window.innerHeight * 1.2) {
-                    heroImg.style.transform = 'translate3d(0,' + (y * 0.25).toFixed(1) + 'px,0)';
-                    heroContent.style.transform = 'translate3d(0,' + (y * -0.08).toFixed(1) + 'px,0)';
-                    heroContent.style.opacity = Math.max(1 - y / (window.innerHeight * 0.9), 0);
+            // Send the inquiry through the visitor's email app (no backend needed on GitHub Pages)
+            var form = document.getElementById('quote-form');
+            var status = document.getElementById('form-status');
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                if (!form.checkValidity()) {
+                    form.reportValidity();
+                    status.textContent = 'Please fill in the highlighted fields and try again.';
+                    return;
                 }
-                ticking = false;
-            }
-            window.addEventListener('scroll', function () {
-                if (!ticking) { ticking = true; requestAnimationFrame(update); }
-            }, { passive: true });
-            update();
+                var f = form.elements;
+                var lines = [
+                    'Name: ' + f.name.value,
+                    'Phone: ' + f.phone.value,
+                    'Email: ' + f.email.value,
+                    'Event type: ' + f.type.value,
+                    'Package: ' + f.package.options[f.package.selectedIndex].text,
+                    'Date: ' + f.date.value,
+                    'Guests: ' + f.guests.value,
+                    'Location: ' + f.location.value,
+                    'Notes: ' + (f.notes.value || 'None')
+                ];
+                var subject = 'Catering request: ' + f.type.value + ' on ' + f.date.value;
+                status.textContent = 'Your email app should open now. If it does not, email ' + EMAIL + ' or call (925) 984-7186.';
+                window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+            });
         })();
     </script>
 </body>
